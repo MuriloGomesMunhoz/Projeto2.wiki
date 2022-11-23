@@ -29,25 +29,27 @@
 
 **Diagrama de estado** 
 
-* [**Estado - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Estados-Cadastro)
-* [**Estado - Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Estado-Servi%C3%A7o)
-* [**Estado - Pagamento**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Estado-Pagamemento)
-* [**Estado - Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Estado-Avalica%C3%A7%C3%A3o)
+* [**Estado - Elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-Elevador)
+* [**Estado - Emergencia**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-Emergencia)
+* [**Estado - Painel**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-Painel)
+* [**Estado - Peso**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-Peso)
+* [**Estado - Prioridade**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-Prioridade)
+* [**Estado - User**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Estados-User)
 
 **Diagrama de Atividade** 
 
-* [**Atividade - Operação completa**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade-%7C--Opera%C3%A7%C3%A3o-Completa)
-* [**Atividade - Pagamento**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade--%7C-Pagamento)
-* [**Atividade - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade-%7C-Cadastro)
+* [**Atividade - Operação completa**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Atividade-%7C-Opera%C3%A7%C3%A3o-Completa)
+* [**Atividade - Manutenção**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Atividade-%7C-Manuten%C3%A7%C3%A3o)
+* [**Atividade - Emergencia**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Atividade-%7C-Emergencia)
 
 
 
 **Diagrama de Componente** 
 
-* [**Componente**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Componente)
+* [**Componente**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Componente)
 
 
 **Diagrama de Implantação** 
 
-* [**Implantação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
+* [**Implantação**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 ***
