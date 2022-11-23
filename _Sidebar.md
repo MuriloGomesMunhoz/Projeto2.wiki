@@ -4,10 +4,14 @@
 * [**Caso de Uso**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Casos-de-Uso)
 
 **Especificações de caso de uso** 
-* [**Especificação - Cadastro Usuário**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Cadastro)
-* [**Especificação - Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Servi%C3%A7o)
-* [**Especificação - Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Avalia%C3%A7%C3%A3o)
-
+* [**Especificação - Chamar o Elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Chamar-o-Elevador)
+* [**Especificação - Gerenciar User**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Gerenciar-User)
+* [**Especificação - Configurar o Elevador no sistema**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Configurar-o-Elevador-no-sistema)
+* [**Especificação - Emitir Cartão**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Emitir-Cart%C3%A3o)
+* [**Especificação - Consultar Viagens Elevadores**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Consultar-Viagens-Elevadores)
+* [**Especificação - Desativar Elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Desativar-Elevador)
+* [**Especificação - Priorização de elevador **](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Prioriza%C3%A7%C3%A3o-de-elevador)
+* [**Especificação - Configurar uso dos elevadores **](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Configurar-uso-dos-elevadores)
 
 **Diagrama de Classe** 
 * [**Diagrama de Classe**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Classes)
