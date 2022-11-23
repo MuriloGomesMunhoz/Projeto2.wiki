@@ -24,7 +24,7 @@
 * [**Sequência - Desativar elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-Desativar-elevador)
 * [**Sequência - Emite Cartão**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-Emite-Cart%C3%A3o)
 * [**Sequência - Gerenciar Users**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-Gerenciar-Users)
-* [**Sequência - Diagrama de Sequência Priorização De Elevador**](hhttps://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-Prioriza%C3%A7%C3%A3o-De-Elevador)
+* [**Sequência - Diagrama de Sequência Priorização De Elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-Prioriza%C3%A7%C3%A3o-De-Elevador)
 * [**Sequência - VIP**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Sequ%C3%AAncia-VIP)
 
 **Diagrama de estado** 
