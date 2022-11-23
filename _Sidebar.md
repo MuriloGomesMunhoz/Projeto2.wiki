@@ -18,9 +18,14 @@
 
 
 **Diagrama de sequêcia** 
-* [**Sequência - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastro)
-* [**Sequência - Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Servi%C3%A7o)
-* [**Sequência - Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Avalia%C3%A7%C3%A3o)
+* [**Sequência - Chamar o Elevador**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Chamar-o-Elevador)
+* [**Sequência - Configurar o Elevador no sistema**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Configurar-o-Elevador-no-sistema)
+* [**Sequência - Consultar Elevador**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Consultar-Elevador)
+* [**Sequência - Desativar elevador**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Desativar-elevador)
+* [**Sequência - Emite Cartão**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Emite-Cart%C3%A3o)
+* [**Sequência - Gerenciar Users**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Gerenciar-Users)
+* [**Sequência - Diagrama de Sequência Priorização De Elevador**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Prioriza%C3%A7%C3%A3o-De-Elevador)
+* [**Sequência - VIP**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/VIP)
 
 **Diagrama de estado** 
 
