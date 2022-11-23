@@ -10,8 +10,8 @@
 * [**Especificação - Emitir Cartão**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Emitir-Cart%C3%A3o)
 * [**Especificação - Consultar Viagens Elevadores**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Consultar-Viagens-Elevadores)
 * [**Especificação - Desativar Elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Desativar-Elevador)
-* [**Especificação - Priorização de elevador **](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Prioriza%C3%A7%C3%A3o-de-elevador)
-* [**Especificação - Configurar uso dos elevadores **](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Configurar-uso-dos-elevadores)
+* [**Especificação - Priorização de elevador**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Prioriza%C3%A7%C3%A3o-de-elevador)
+* [**Especificação - Configurar uso dos elevadores**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Especifica%C3%A7%C3%A3o-%7C-Configurar-uso-dos-elevadores)
 
 **Diagrama de Classe** 
 * [**Diagrama de Classe**](https://github.com/MuriloGomesMunhoz/Projeto2/wiki/Diagrama-de-Classes)
