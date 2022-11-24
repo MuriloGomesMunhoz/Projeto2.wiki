@@ -1,1 +1,2 @@
-![Diagrama_De_Caso_De_Uso drawio](https://user-images.githubusercontent.com/62662399/203649406-0efb3a64-b19b-4758-b78f-7df2d4098ca5.svg)
+
+![DiagramaCasoDeUso drawio](https://user-images.githubusercontent.com/62662399/203669057-c1a1b3a6-3177-4c4d-b8bc-6761b6d06d7f.svg)
